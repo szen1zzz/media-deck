@@ -7,9 +7,23 @@
 
 A compact local media controller for Linux X11 desktops.
 
+## Demonstration
+
+![Animated application demonstration](assets/demo.gif)
+
+The animation demonstrates synthetic track metadata, cover artwork, playback states, repeat, shuffle, appearance settings, and resizing. It contains no music, personal playback data, or third party album artwork.
+
 ## Features
 
 Cover artwork, track metadata, previous track, play/pause, next track, repeat off/all/one, shuffle, color presets, custom RGB, and resizing. The window stays above other windows and on every desktop. Spotify is preferred when multiple MPRIS players are available.
+
+## Screenshots
+
+| Standard appearance | Alternate color and larger window |
+| :---: | :---: |
+| ![Media Deck with synthetic track metadata](assets/screenshot.png) | ![Media Deck with an alternate color and larger window](assets/colors-and-size.png) |
+
+These images render the actual application widget with synthetic metadata and an original placeholder cover. The player controls operate through the local MPRIS interface when a supported media player is running.
 
 ## Installation
 
