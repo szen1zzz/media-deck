@@ -9,7 +9,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [{name = "Szenix"}]
-dependencies = ["PySide6>=6.8", "dbus-python>=1.3.2", "python-xlib>=0.33"]
+dependencies = ["PySide6-Essentials>=6.8", "dbus-python>=1.3.2", "python-xlib>=0.33"]
 [project.urls]
 Homepage = "https://github.com/szen1zzz/media-deck"
 Issues = "https://github.com/szen1zzz/media-deck/issues"

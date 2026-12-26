@@ -6,7 +6,7 @@ Supported distribution targets match Spotify Block Lyrics: Arch Linux, Manjaro, 
 
 ```sh
 sudo apt update
-sudo apt install python3 python3-venv pipx libdbus-1-dev libglib2.0-dev pkg-config build-essential libegl1 libopengl0 libxcb-cursor0
+sudo apt install python3 python3-venv pipx libdbus-1-dev libglib2.0-dev pkg-config build-essential libgl1 libxkbcommon0 libx11-xcb1 libxrender1 libxi6 libsm6 libegl1 libopengl0 libxcb-cursor0
 pipx install ./media_deck-0.1.0-py3-none-any.whl
 media-deck
 ```
