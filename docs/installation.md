@@ -7,7 +7,7 @@ Supported distribution targets match Spotify Block Lyrics: Arch Linux, Manjaro, 
 ```sh
 sudo apt update
 sudo apt install python3 python3-venv pipx libdbus-1-dev libglib2.0-dev pkg-config build-essential libegl1 libopengl0 libxcb-cursor0
-pipx install ./dist/media_deck-0.1.0-py3-none-any.whl
+pipx install ./media_deck-0.1.0-py3-none-any.whl
 media-deck
 ```
 
@@ -18,7 +18,7 @@ Download the wheel from Releases first. dbus-python may compile against the inst
 ```sh
 sudo pacman -Syu
 sudo pacman -S --needed python python-pipx dbus base-devel pyside6 python-dbus python-xlib
-pipx install ./dist/media_deck-0.1.0-py3-none-any.whl
+pipx install ./media_deck-0.1.0-py3-none-any.whl
 media-deck
 ```
 
